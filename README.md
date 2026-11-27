@@ -1,6 +1,6 @@
 
 <h1 align="center">Hi 👋, I'm Komal Gulve</h1>
-<h3 align="center">Software Developer | Data Science Enthusiast</h3>
+<h3 align="center">Software Developer | Data Science</h3>
 
 <p align="center">
   Passionate about building applications, solving problems,
